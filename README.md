@@ -21,10 +21,9 @@ The public `/data` directory lists two categories:
 
 | Category | Page | URL | Access |
 | --- | --- | --- | --- |
-| Theses | $NOCK | `/data/nock` | Password |
 | Theses | $META | `/data/meta` | Password |
 | Theses | $CRED | `/data/cred` | Password |
-| Theses | $PRL | `/data/prl` | Password |
+| Theses | $CARS | `/data/cars` | Password |
 | Dashboards | Open Compute Inference | `/dash/open-compute-inference` | Password |
 | Dashboards | Hobbyist Inference Economics | `/dash/hobbyist-inference-economics` | Password |
 
@@ -48,13 +47,12 @@ the old `/data` cookie.
 
 ### Building Data Room pages
 
-The NOCK report is implemented; the other entries currently show “Coming soon.”
+All entries currently show “Coming soon.”
 
 - `src/app/data/entries.ts` is the shared list of titles, categories, URLs, and access settings. It also supplies the allowed destinations after login. Register new entries here once. `entry-metadata.ts` builds each entry's page metadata and link-preview card from it.
 - Each URL has its own `page.tsx`. The shared `EntryPlaceholder` reads the entry's access setting and supplies the appropriate password gate or placeholder.
 - `src/app/data/entry-shell.tsx` provides the shared heading, return link, and lock action for finished pages.
-- `src/app/data/nock/page.tsx` checks access before importing `report.tsx`. Follow this pattern when replacing a protected placeholder with real content. Protect any private data endpoints too.
-- NOCK copy, narrative, and model values live in `report-copy.ts`, `report-content.ts`, and `report-data.ts`. Its chart and validation stay local to the report; other pages do not need to adopt them.
+- When replacing a protected placeholder with real content, check access in `page.tsx` before importing the content module. Protect any private data endpoints too.
 
 Open Compute Inference is public: build its content directly in
 `src/app/dash/open-compute-inference/page.tsx`.
@@ -68,8 +66,7 @@ pnpm test
 pnpm build
 ```
 
-Access/session tests live in `tests/data-room-session.test.mjs`; report model
-tests live in `tests/nock-report-core.test.mjs`. Type checking also flags unused
+Access/session tests live in `tests/data-room-session.test.mjs`. Type checking also flags unused
 local code and parameters.
 
 ## Design handoff

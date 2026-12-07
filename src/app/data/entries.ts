@@ -6,10 +6,9 @@ export type DataRoomEntry = {
 };
 
 export const dataRoomEntries = {
-  nock: { title: "$NOCK", category: "Theses", href: "/data/nock", access: "protected" },
   meta: { title: "$META", category: "Theses", href: "/data/meta", access: "protected" },
   cred: { title: "$CRED", category: "Theses", href: "/data/cred", access: "protected" },
-  prl: { title: "$PRL", category: "Theses", href: "/data/prl", access: "protected" },
+  cars: { title: "$CARS", category: "Theses", href: "/data/cars", access: "protected" },
   openCompute: {
     title: "Open Compute Inference",
     category: "Dashboards",

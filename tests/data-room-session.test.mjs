@@ -37,8 +37,8 @@ test("data-room next destinations are allowlisted", () => {
     assert.equal(getSafeDataRoomNextPath(destination), destination);
   }
   assert.equal(
-    getSafeDataRoomNextPath("/data/nock?view=stage-2#stage-2"),
-    "/data/nock?view=stage-2#stage-2",
+    getSafeDataRoomNextPath("/data/meta?view=stage-2#stage-2"),
+    "/data/meta?view=stage-2#stage-2",
   );
   assert.equal(
     getSafeDataRoomNextPath("/dash/hobbyist-inference-economics?view=cost#results"),
@@ -51,12 +51,12 @@ test("data-room next destinations are allowlisted", () => {
     123,
     "",
     "https://example.com",
-    "//example.com/data/nock",
-    "/data\\nock",
+    "//example.com/data/meta",
+    "/data\\meta",
     "/data/unlisted-thesis",
     "/dash/unlisted-dashboard",
-    "/data/nock/extra",
-    "/data/nock/../../admin",
+    "/data/meta/extra",
+    "/data/meta/../../admin",
     "/data/%2e%2e/admin",
     "/%2f%2fexample.com",
   ]) {
