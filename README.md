@@ -24,6 +24,7 @@ The public `/data` directory lists two categories:
 | Theses | $META | `/data/meta` | Password |
 | Theses | $CRED | `/data/cred` | Password |
 | Theses | $CARS | `/data/cars` | Password |
+| Theses | $HYPE | `/data/hype` | Password |
 | Dashboards | Open Compute Inference | `/dash/open-compute-inference` | Password |
 | Dashboards | Hobbyist Inference Economics | `/dash/hobbyist-inference-economics` | Password |
 

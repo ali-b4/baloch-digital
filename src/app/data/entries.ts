@@ -9,6 +9,7 @@ export const dataRoomEntries = {
   meta: { title: "$META", category: "Theses", href: "/data/meta", access: "protected" },
   cred: { title: "$CRED", category: "Theses", href: "/data/cred", access: "protected" },
   cars: { title: "$CARS", category: "Theses", href: "/data/cars", access: "protected" },
+  hype: { title: "$HYPE", category: "Theses", href: "/data/hype", access: "protected" },
   openCompute: {
     title: "Open Compute Inference",
     category: "Dashboards",
